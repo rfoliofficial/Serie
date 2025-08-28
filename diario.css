@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", sans-serif;
+    color: #333;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    background: #f9f9f9;
+}
+
+header {
+    grid-row: 1;
+    text-align: center;
+    padding: 20px;
+    background: #00c3d1;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+main {
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.336);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+main p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #000000;
+    font-family: "Georgia", serif; 
+}
+
+main img {
+    justify-self: center;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    justify-content: center;
+    padding: 15px;
+    background: #333;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    background: #ffffff7c;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background: #33836f;
+    color: rgba(255, 255, 255, 0.521);
+}
+
+@media (max-width: 501px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    nav {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    nav a {
+        width: auto;
+        max-width: 200px;
+        margin: 0 auto; 
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+}
+
+#fundo {
+    background: radial-gradient( #3f4041, #2dadbe);
+}
+
+#fundo2 {
+    background: radial-gradient( #ffe0b2, #ee6840);
+}
+
+#fundo3 {
+    background: radial-gradient( #d1c4e9, #b39ddb);
+}
+
+#fundo4 {
+    background: radial-gradient( #f8bbd0, #ce93d8);
+}
